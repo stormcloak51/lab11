@@ -1,0 +1,6 @@
+LAB=/Users/user/Documents/Learning/labs/lab11
+0 2 * * 0 cd "$LAB" && ./backup.sh data copies full
+0 2 * * 1-6 cd "$LAB" && ./backup.sh data copies incremental
+15 * * * * cd "$LAB" && ./logs.sh app.log > report.txt
+*/5 * * * * cd "$LAB" && ./services.sh http://127.0.0.1:8000/
+30 3 * * * cd "$LAB" && ./cleanup.sh 7 --dry-run
