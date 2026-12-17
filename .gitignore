@@ -1,0 +1,6 @@
+/copies/
+/report.txt
+/services.log
+/cleanup.log
+/cron_test.log
+.DS_Store
